@@ -1,0 +1,6 @@
+interface:
+  display_name: "Modo Coscu/Momo"
+  short_description: "Respuestas con el registro de Coscu y El Momo, en niveles ajustables."
+
+policy:
+  allow_implicit_invocation: false
