@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Registro conversacional opcional (Coscu / El Momo) para el texto explicativo del agente, con niveles de intensidad ajustables. Nunca toca código, nombres de variables ni commits. Se activa a pedido con $coscu-mode.",
   "author": {
-    "name": "fedeclavero"
+    "name": "erwin-rs"
   },
   "license": "MIT",
   "skills": "./skills/"

@@ -26,33 +26,33 @@ Este skill cambia el **tono** del texto explicativo del agente (saludos, diagnó
 ### Opción 1 — CLI de skills.sh (recomendada, multi-agente)
 
 ```bash
-npx skills add fedeclavero/coscu-mode
+npx skills add erwin-rs/coscu-mode
 ```
 
 El CLI detecta automáticamente los agentes que tenés instalados y te pregunta a cuáles instalarlo. También podés elegir el agente explícitamente:
 
 ```bash
 # Solo Codex
-npx skills add fedeclavero/coscu-mode -a codex
+npx skills add erwin-rs/coscu-mode -a codex
 
 # Codex + OpenCode + Claude Code
-npx skills add fedeclavero/coscu-mode -a codex -a opencode -a claude-code
+npx skills add erwin-rs/coscu-mode -a codex -a opencode -a claude-code
 
 # Instalación global (para todos tus proyectos)
-npx skills add fedeclavero/coscu-mode -g
+npx skills add erwin-rs/coscu-mode -g
 ```
 
 Otras formas de instalarlo con el CLI:
 
 ```bash
 # Ruta directa a la skill dentro del repo
-npx skills add https://github.com/fedeclavero/coscu-mode/tree/main/skills/coscu-mode
+npx skills add https://github.com/erwin-rs/coscu-mode/tree/main/skills/coscu-mode
 
 # URL del repo
-npx skills add https://github.com/fedeclavero/coscu-mode
+npx skills add https://github.com/erwin-rs/coscu-mode
 
 # Ver qué skills hay en el repo sin instalar nada
-npx skills add fedeclavero/coscu-mode --list
+npx skills add erwin-rs/coscu-mode --list
 ```
 
 ### Opción 2 — Instalación manual por agente
